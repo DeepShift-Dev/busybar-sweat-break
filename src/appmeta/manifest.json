@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.sweatbrk",
+  "name": "Sweat Break",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "No-equipment workouts, from a desk break to a full session: a little figure shows each move while the bar keeps time.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 128
+}

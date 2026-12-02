@@ -1,0 +1,22 @@
+{
+  "category": "utilities",
+  "short_description": "No-equipment workouts, from a desk break to a full session: a little figure shows each move while the bar keeps time.",
+  "description": "Sweat Break runs a workout for you: it times every set and every rest, counts down the last three seconds with beeps, and shows an animated figure doing each exercise. Every exercise is done on the floor with no equipment, so it fits a short break at the desk as well as a full session.\n\n## How a workout runs\n\n- Pick a workout with the wheel and press Start. A five-second count-in gets you into place.\n- A timed set counts down in green, beeps on its last three seconds and moves on by itself, so interval workouts need no hands. A stray press in its first second does nothing.\n- A rest counts down in blue and shows what comes next.\n- A counted set shows its reps and waits for you: as it begins, it shows the Start/Pause button and the word done, so you know what to press when the set is done.\n- A thin line along the top fills as the whole workout goes by, and small squares count the sets of each exercise. The back display shows the whole workout as a list, with a bar that fills as you go and about how long is left.\n- Paused, turn the wheel to change the clock, or press Back to put the workout down for later: pick it again within two hours to go on from the same set.\n- At the end a figure cheers under falling confetti, with how long it took, the sets and reps you did, and a streak of days for that workout. Left alone, it goes back to the menu after two minutes.\n- Closed partway, for example when another app starts? Open it again within two hours and it offers to go on from the set you were on.\n\n## Workouts included\n\n- **5 Minute**, **10 Minute** and **20 Minute**: interval workouts that last exactly what their names say\n- **Strength**: counted sets with a timed rest after each\n- Up to six workouts of your own\n\n## Make it yours, on the BUSY Bar\n\nHold OK on a workout to edit it. No typing is needed.\n\n- Choose from 15 exercises in five groups: Upper body, Legs, Core, Cardio and Cool down.\n- For each exercise, set the number of sets, the reps or the time, and the rest after it.\n- Repeat the whole workout in rounds, with a rest between rounds.\n- Move exercises earlier or later, remove them (it asks first: Start says yes, Back says no), or add more, up to 12 in a workout.\n- The three timed workouts keep their length: swap or move their exercises, or copy one to a workout of your own to change more.\n\n## Controls\n\n- **Wheel**: pick a workout. During a workout, add or take away 5 seconds (paused too), or a rep.\n- **Start**: begin, then go on to what comes next.\n- **OK**: pause and resume. Hold it in the menu to edit a workout.\n- **Back**: the set before; on the first set it cancels the workout, and while paused it keeps it for later.\n\nA press held a moment too long still counts, and the back display names what every control does on each screen.\n\n## Settings\n\n- **Sounds**: a beep on each of the last three seconds, a tone for work, rest and the end, and a soft low note when the wheel goes no further.\n- **Workout names**: names for the workouts you build on the bar, typed in the BUSY Bar's web page. Name workout in the editor shows the bar's address and where to type.\n- **Show tips**: the first-launch tips once, or every time the app opens.\n\n## Exercise safety\n\nSweat Break times workouts; it is not medical advice. Stop at once if anything hurts or you feel dizzy, faint or short of breath. If you are unsure whether these exercises are right for you, check with a doctor first.\n\nSweat Break works offline, needs no account and sends nothing anywhere.",
+  "changelog": "First release: three interval workouts timed to the second and a strength workout, an on-bar editor with 15 animated exercises in five groups, timed rests and rounds, sounds, a cheering finish with sets, reps and day streaks.",
+  "screenshots": [
+    "screenshots/front-1.png",
+    "screenshots/front-13.png",
+    "screenshots/front-2.png",
+    "screenshots/front-3.png",
+    "screenshots/front-4.png",
+    "screenshots/front-9.png",
+    "screenshots/front-10.png",
+    "screenshots/front-11.png",
+    "screenshots/front-12.png"
+  ],
+  "back_screenshots": [
+    "screenshots/back-5.png",
+    "screenshots/back-6.png",
+    "screenshots/back-7.png"
+  ]
+}

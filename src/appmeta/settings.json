@@ -1,0 +1,35 @@
+{
+  "format_version": 1,
+  "version": 7,
+  "fields": {
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "A beep on each of the last three seconds of a clock, a tone when work starts, when a rest starts and at the end, and a soft low note when the wheel goes no further.",
+      "default": true
+    },
+    "names": {
+      "type": "string",
+      "label": "Workout names",
+      "description": "Names for the workouts you build on the bar, separated by commas: the first goes to Custom 1, the next to Custom 2. Up to 16 letters each. Example: Leg day, Morning HIIT",
+      "max_length": 120,
+      "default": ""
+    },
+    "tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ],
+      "default": "once"
+    }
+  }
+}
